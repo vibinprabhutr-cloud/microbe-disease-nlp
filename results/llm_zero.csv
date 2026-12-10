@@ -1,0 +1,2 @@
+model,mode,lora_val_f1_per_epoch,test_macro_f1,test_invalid_rate
+Qwen/Qwen2.5-1.5B-Instruct,zero,,0.3795,0.0087

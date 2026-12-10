@@ -1,0 +1,36 @@
+site,genus,coefficient,your labels,BiomedBERT,Qwen LoRA
+rectum,Bifidobacterium,-0.1214,"up (1 up, 0 down)","up (5 up, 3 down)","up (6 up, 4 down)"
+rectum,Odoribacter,0.2036,"none (0 up, 0 down)","down (0 up, 1 down)","tie (1 up, 1 down)"
+rectum,Lactobacillus,-0.2315,"up (1 up, 0 down)","up (2 up, 0 down)","tie (2 up, 2 down)"
+rectum,Streptococcus,-0.0705,"none (0 up, 0 down)","up (4 up, 1 down)","up (2 up, 1 down)"
+rectum,Clostridium,-0.028,"down (1 up, 2 down)","down (6 up, 10 down)","down (5 up, 11 down)"
+rectum,Eubacterium,-0.2659,"down (0 up, 2 down)","down (1 up, 4 down)","down (1 up, 4 down)"
+rectum,Blautia,-0.001,"none (0 up, 0 down)","tie (2 up, 2 down)","down (0 up, 3 down)"
+rectum,Dorea,0.0276,not mentioned,not mentioned,not mentioned
+rectum,Roseburia,-0.6728,"down (0 up, 1 down)","down (2 up, 6 down)","down (0 up, 9 down)"
+rectum,Tyzzerella,0.0536,not mentioned,not mentioned,not mentioned
+rectum,Drancourtella,-0.1196,not mentioned,not mentioned,not mentioned
+rectum,Ruminococcus,-0.1007,"down (1 up, 3 down)","up (10 up, 6 down)","down (7 up, 8 down)"
+rectum,Veillonella,0.0141,"up (1 up, 0 down)","up (3 up, 1 down)","up (4 up, 0 down)"
+rectum,Sutterella,0.0033,"none (0 up, 0 down)","tie (1 up, 1 down)","tie (1 up, 1 down)"
+rectum,Haemophilus,0.3669,not mentioned,"up (2 up, 0 down)","up (2 up, 0 down)"
+ileum,Bifidobacterium,-0.2421,"up (1 up, 0 down)","up (5 up, 3 down)","up (6 up, 4 down)"
+ileum,Prevotella,-0.0782,"up (1 up, 0 down)","up (2 up, 0 down)","up (2 up, 0 down)"
+ileum,Flavonifractor,0.0004,not mentioned,"none (0 up, 0 down)","up (1 up, 0 down)"
+ileum,Clostridium,-0.01,"down (1 up, 2 down)","down (6 up, 10 down)","down (5 up, 11 down)"
+ileum,Eubacterium,-0.1403,"down (0 up, 2 down)","down (1 up, 4 down)","down (1 up, 4 down)"
+ileum,Dorea,0.1326,not mentioned,not mentioned,not mentioned
+ileum,Eisenbergiella,0.0614,not mentioned,not mentioned,not mentioned
+ileum,Lachnospira,-0.0465,not mentioned,"down (0 up, 1 down)","tie (1 up, 1 down)"
+ileum,Roseburia,-0.6658,"down (0 up, 1 down)","down (2 up, 6 down)","down (0 up, 9 down)"
+ileum,Intestinibacter,-0.0261,not mentioned,"up (1 up, 0 down)","up (1 up, 0 down)"
+ileum,Anaerotruncus,0.0429,not mentioned,not mentioned,not mentioned
+ileum,Caproiciproducens,-0.0368,not mentioned,not mentioned,not mentioned
+ileum,Faecalibacterium,0.0672,"down (1 up, 6 down)","down (8 up, 26 down)","down (2 up, 29 down)"
+ileum,Ruminococcus,-0.0618,"down (1 up, 3 down)","up (10 up, 6 down)","down (7 up, 8 down)"
+ileum,Erysipelatoclostridium,-0.0561,"none (0 up, 0 down)","up (1 up, 0 down)","none (0 up, 0 down)"
+ileum,Phascolarctobacterium,0.1465,"none (0 up, 0 down)","up (1 up, 0 down)","none (0 up, 0 down)"
+ileum,Dialister,0.223,not mentioned,"up (3 up, 1 down)","tie (2 up, 2 down)"
+ileum,Veillonella,0.0816,"up (1 up, 0 down)","up (3 up, 1 down)","up (4 up, 0 down)"
+ileum,Parasutterella,0.045,not mentioned,not mentioned,not mentioned
+ileum,Haemophilus,0.1273,not mentioned,"up (2 up, 0 down)","up (2 up, 0 down)"

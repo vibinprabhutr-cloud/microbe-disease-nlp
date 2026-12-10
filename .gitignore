@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+# Trained models (2 GB); rebuild them with the scripts
+models/
+results/before_relabel_563-569/qwen_lora/
+kaggle_upload.zip
+data/labels_backup_*.csv
+# Raw PubMed abstracts are left out because publisher copyright may apply
+data/abstracts.jsonl

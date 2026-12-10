@@ -1,0 +1,9 @@
+genus,reported_in_CD,observed_rectum,observed_ileum,your labels,BiomedBERT,Qwen LoRA
+Escherichia,up,up,up,"up (10 up, 0 down)","up (27 up, 3 down)","up (26 up, 4 down)"
+Haemophilus,up,up,up,not mentioned,"up (2 up, 0 down)","up (2 up, 0 down)"
+Veillonella,up,up,up,"up (1 up, 0 down)","up (3 up, 1 down)","up (4 up, 0 down)"
+Fusobacterium,up,up,up,"none (0 up, 0 down)","up (4 up, 0 down)","up (4 up, 1 down)"
+Faecalibacterium,down,down,down,"down (1 up, 6 down)","down (8 up, 26 down)","down (2 up, 29 down)"
+Roseburia,down,down,down,"down (0 up, 1 down)","down (2 up, 6 down)","down (0 up, 9 down)"
+Bacteroides,down,down,up,"down (2 up, 3 down)","up (13 up, 5 down)","down (8 up, 10 down)"
+Blautia,down,down,down,"none (0 up, 0 down)","tie (2 up, 2 down)","down (0 up, 3 down)"

@@ -1,0 +1,25 @@
+model,subset,rows,accuracy
+majority class,negated,9,0.222
+keyword rule,negated,9,0.333
+BiomedBERT,negated,9,0.889
+Qwen zero-shot,negated,9,0.444
+Qwen few-shot,negated,9,0.222
+Qwen LoRA,negated,9,0.333
+majority class,not negated,221,0.688
+keyword rule,not negated,221,0.683
+BiomedBERT,not negated,221,0.756
+Qwen zero-shot,not negated,221,0.353
+Qwen few-shot,not negated,221,0.52
+Qwen LoRA,not negated,221,0.819
+majority class,hedged,5,0.0
+keyword rule,hedged,5,0.6
+BiomedBERT,hedged,5,0.0
+Qwen zero-shot,hedged,5,0.8
+Qwen few-shot,hedged,5,0.6
+Qwen LoRA,hedged,5,0.4
+majority class,not hedged,225,0.684
+keyword rule,not hedged,225,0.671
+BiomedBERT,not hedged,225,0.778
+Qwen zero-shot,not hedged,225,0.347
+Qwen few-shot,not hedged,225,0.507
+Qwen LoRA,not hedged,225,0.809

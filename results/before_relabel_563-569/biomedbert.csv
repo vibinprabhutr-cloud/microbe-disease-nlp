@@ -1,0 +1,2 @@
+model,epochs_run,best_epoch,val_macro_f1,test_macro_f1
+BiomedBERT,8,6,0.4396,0.6648

@@ -1,0 +1,96 @@
+source,genus,rows,papers,papers_up,papers_down,papers_mixed,papers_no_change,direction,sign_test_p,bh_q
+your labels,Akkermansia,4,4,0,2,0,0,down,0.5,1.0
+your labels,Anaerostipes,1,1,0,1,0,0,down,1.0,1.0
+your labels,Bacteroides,13,8,2,3,0,0,down,1.0,1.0
+your labels,Bifidobacterium,2,2,1,0,0,0,up,1.0,1.0
+your labels,Blautia,2,2,0,0,0,0,none,,
+your labels,Clostridium,7,6,1,2,0,0,down,1.0,1.0
+your labels,Coprococcus,2,2,0,1,0,0,down,1.0,1.0
+your labels,Desulfovibrio,1,1,0,0,0,0,none,,
+your labels,Erysipelatoclostridium,2,2,0,0,0,0,none,,
+your labels,Escherichia,18,15,10,0,0,0,up,0.00195,0.0293
+your labels,Eubacterium,2,2,0,2,0,0,down,0.5,1.0
+your labels,Faecalibacterium,19,10,1,6,0,0,down,0.125,0.938
+your labels,Fusobacterium,1,1,0,0,0,0,none,,
+your labels,Lachnoclostridium,1,1,1,0,0,0,up,1.0,1.0
+your labels,Lactobacillus,2,2,1,0,0,0,up,1.0,1.0
+your labels,Odoribacter,2,1,0,0,0,0,none,,
+your labels,Oscillibacter,1,1,0,0,0,0,none,,
+your labels,Parabacteroides,1,1,0,0,0,0,none,,
+your labels,Phascolarctobacterium,1,1,0,0,0,0,none,,
+your labels,Prevotella,5,3,1,0,0,0,up,1.0,1.0
+your labels,Roseburia,2,2,0,1,0,0,down,1.0,1.0
+your labels,Ruminococcus,8,6,1,3,0,0,down,0.625,1.0
+your labels,Streptococcus,1,1,0,0,0,0,none,,
+your labels,Sutterella,1,1,0,0,0,0,none,,
+your labels,Veillonella,2,2,1,0,0,0,up,1.0,1.0
+BiomedBERT,Akkermansia,10,10,2,4,0,0,down,0.688,1.0
+BiomedBERT,Alistipes,2,2,0,0,0,0,none,,
+BiomedBERT,Anaerostipes,4,4,1,2,0,0,down,1.0,1.0
+BiomedBERT,Bacteroides,39,26,13,5,0,0,up,0.0963,0.938
+BiomedBERT,Bifidobacterium,18,16,5,3,0,0,up,0.727,1.0
+BiomedBERT,Blautia,5,5,2,2,0,0,tie,1.0,1.0
+BiomedBERT,Clostridium,31,25,6,10,1,0,down,0.454,1.0
+BiomedBERT,Collinsella,1,1,0,1,0,0,down,1.0,1.0
+BiomedBERT,Coprococcus,8,8,1,5,0,0,down,0.219,1.0
+BiomedBERT,Desulfovibrio,1,1,0,0,0,0,none,,
+BiomedBERT,Dialister,7,5,3,1,0,0,up,0.625,1.0
+BiomedBERT,Erysipelatoclostridium,2,2,1,0,0,0,up,1.0,1.0
+BiomedBERT,Escherichia,50,39,27,3,0,0,up,8.43e-06,0.000253
+BiomedBERT,Eubacterium,7,7,1,4,0,0,down,0.375,1.0
+BiomedBERT,Faecalibacterium,54,36,8,26,0,0,down,0.00294,0.044
+BiomedBERT,Flavonifractor,1,1,0,0,0,0,none,,
+BiomedBERT,Fusicatenibacter,1,1,0,1,0,0,down,1.0,1.0
+BiomedBERT,Fusobacterium,9,8,4,0,0,0,up,0.125,0.938
+BiomedBERT,Gemmiger,2,2,0,1,0,0,down,1.0,1.0
+BiomedBERT,Haemophilus,2,2,2,0,0,0,up,0.5,1.0
+BiomedBERT,Hungatella,1,1,0,0,0,0,none,,
+BiomedBERT,Intestinibacter,1,1,1,0,0,0,up,1.0,1.0
+BiomedBERT,Lachnoclostridium,1,1,1,0,0,0,up,1.0,1.0
+BiomedBERT,Lachnospira,2,2,0,1,0,0,down,1.0,1.0
+BiomedBERT,Lactobacillus,12,9,2,0,0,0,up,0.5,1.0
+BiomedBERT,Odoribacter,3,2,0,1,0,0,down,1.0,1.0
+BiomedBERT,Oscillibacter,2,2,0,0,0,0,none,,
+BiomedBERT,Parabacteroides,2,2,1,1,0,0,tie,1.0,1.0
+BiomedBERT,Phascolarctobacterium,1,1,1,0,0,0,up,1.0,1.0
+BiomedBERT,Prevotella,8,5,2,0,0,0,up,0.5,1.0
+BiomedBERT,Roseburia,13,12,2,6,0,0,down,0.289,1.0
+BiomedBERT,Ruminococcus,33,21,10,6,1,0,up,0.454,1.0
+BiomedBERT,Streptococcus,5,5,4,1,0,0,up,0.375,1.0
+BiomedBERT,Sutterella,4,3,1,1,0,0,tie,1.0,1.0
+BiomedBERT,Veillonella,5,5,3,1,0,0,up,0.625,1.0
+Qwen LoRA,Akkermansia,10,10,2,3,0,0,down,1.0,1.0
+Qwen LoRA,Alistipes,2,2,0,2,0,0,down,0.5,1.0
+Qwen LoRA,Anaerostipes,4,4,1,2,0,0,down,1.0,1.0
+Qwen LoRA,Bacteroides,39,26,8,10,2,0,down,0.815,1.0
+Qwen LoRA,Bifidobacterium,18,16,6,4,0,0,up,0.754,1.0
+Qwen LoRA,Blautia,5,5,0,3,0,0,down,0.25,1.0
+Qwen LoRA,Clostridium,31,25,5,11,0,0,down,0.21,1.0
+Qwen LoRA,Collinsella,1,1,0,1,0,0,down,1.0,1.0
+Qwen LoRA,Coprococcus,8,8,0,6,0,0,down,0.0312,0.234
+Qwen LoRA,Desulfovibrio,1,1,0,0,0,0,none,,
+Qwen LoRA,Dialister,7,5,2,2,0,0,tie,1.0,1.0
+Qwen LoRA,Erysipelatoclostridium,2,2,0,0,0,0,none,,
+Qwen LoRA,Escherichia,50,39,26,4,1,0,up,5.95e-05,0.000892
+Qwen LoRA,Eubacterium,7,7,1,4,0,0,down,0.375,1.0
+Qwen LoRA,Faecalibacterium,54,36,2,29,0,0,down,4.63e-07,1.39e-05
+Qwen LoRA,Flavonifractor,1,1,1,0,0,0,up,1.0,1.0
+Qwen LoRA,Fusicatenibacter,1,1,0,1,0,0,down,1.0,1.0
+Qwen LoRA,Fusobacterium,9,8,4,1,0,0,up,0.375,1.0
+Qwen LoRA,Gemmiger,2,2,0,1,0,0,down,1.0,1.0
+Qwen LoRA,Haemophilus,2,2,2,0,0,0,up,0.5,1.0
+Qwen LoRA,Hungatella,1,1,0,0,0,0,none,,
+Qwen LoRA,Intestinibacter,1,1,1,0,0,0,up,1.0,1.0
+Qwen LoRA,Lachnoclostridium,1,1,1,0,0,0,up,1.0,1.0
+Qwen LoRA,Lachnospira,2,2,1,1,0,0,tie,1.0,1.0
+Qwen LoRA,Lactobacillus,12,9,2,2,0,0,tie,1.0,1.0
+Qwen LoRA,Odoribacter,3,2,1,1,0,0,tie,1.0,1.0
+Qwen LoRA,Oscillibacter,2,2,0,0,0,0,none,,
+Qwen LoRA,Parabacteroides,2,2,0,1,0,0,down,1.0,1.0
+Qwen LoRA,Phascolarctobacterium,1,1,0,0,0,0,none,,
+Qwen LoRA,Prevotella,8,5,2,0,0,0,up,0.5,1.0
+Qwen LoRA,Roseburia,13,12,0,9,0,0,down,0.00391,0.0391
+Qwen LoRA,Ruminococcus,33,21,7,8,1,0,down,1.0,1.0
+Qwen LoRA,Streptococcus,5,5,2,1,0,0,up,1.0,1.0
+Qwen LoRA,Sutterella,4,3,1,1,0,0,tie,1.0,1.0
+Qwen LoRA,Veillonella,5,5,4,0,0,0,up,0.125,0.75

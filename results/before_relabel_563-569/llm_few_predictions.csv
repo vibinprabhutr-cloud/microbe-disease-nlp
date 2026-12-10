@@ -1,0 +1,323 @@
+row_id,pmid,part,gold,pred,taxon_out,raw,prob_increased,prob_decreased,prob_no_change,prob_no_relation
+1612,39972069,val,no_relation,decreased,Clostridia,"{""taxon"": ""Clostridia"", ""direction"": ""decreased""}",0.006079,0.703045,0.181044,0.109831
+1613,39972069,val,no_relation,decreased,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""decreased""}",0.016881,0.493062,0.332818,0.157239
+1614,39972069,val,no_relation,decreased,Bacilli,"{""taxon"": ""Bacilli"", ""direction"": ""decreased""}",0.012379,0.526035,0.313488,0.148098
+233,35151255,val,increased,increased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""increased""}",0.970247,0.025815,0.003289,0.000649
+234,35151255,val,increased,decreased,Prevotella,"{""taxon"": ""Prevotella"", ""direction"": ""decreased""}",0.240858,0.741772,0.016197,0.001174
+235,35151255,val,decreased,decreased,Parabacteroides,"{""taxon"": ""Parabacteroides"", ""direction"": ""decreased""}",0.001312,0.989042,0.009424,0.000222
+236,35151255,val,decreased,decreased,Porphyromonas,"{""taxon"": ""Porphyromonas"", ""direction"": ""decreased""}",0.00131,0.987779,0.010549,0.000361
+237,35151255,val,decreased,decreased,Alistipes,"{""taxon"": ""Alistipes"", ""direction"": ""decreased""}",0.001692,0.993127,0.00501,0.000171
+238,35151255,val,decreased,decreased,Parasutterella,"{""taxon"": ""Parasutterella"", ""direction"": ""decreased""}",0.001493,0.992644,0.005691,0.000172
+158,41374065,val,no_relation,decreased,Bifidobacterium longum,"{""taxon"": ""Bifidobacterium longum"", ""direction"": ""decreased""}",0.00244,0.987987,0.007638,0.001935
+810,39306158,val,no_relation,no_relation,Tremella,"{""taxon"": ""Tremella"", ""direction"": ""no_relation""}",0.006581,0.028509,0.091936,0.872974
+1522,39079268,val,no_relation,no_relation,Bacillus paralicheniformis,"{""taxon"": ""Bacillus paralicheniformis"", ""direction"": ""no_relation""}",0.08066,0.062075,0.156262,0.701002
+1523,39079268,val,no_relation,increased,B. paralicheniformis,"{""taxon"": ""B. paralicheniformis"", ""direction"": ""increased""}",0.664545,0.06146,0.128325,0.14567
+991,38061697,val,no_relation,no_relation,Lycium barbarum,"{""taxon"": ""Lycium barbarum"", ""direction"": ""no_relation""}",0.071888,0.062768,0.211907,0.653437
+992,38061697,val,no_relation,decreased,Mucispirillum,"{""taxon"": ""Mucispirillum"", ""direction"": ""decreased""}",0.005818,0.980291,0.011832,0.002059
+993,38061697,val,no_relation,decreased,Sutterella,"{""taxon"": ""Sutterella"", ""direction"": ""decreased""}",0.015629,0.968814,0.013251,0.002306
+151,37071621,val,increased,increased,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""increased""}",0.928873,0.030571,0.031518,0.009038
+152,37071621,val,no_relation,no_change,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""no_change""}",0.021902,0.340905,0.480974,0.156219
+153,37071621,val,increased,increased,Actinomyces,"{""taxon"": ""Actinomyces"", ""direction"": ""increased""}",0.878311,0.029823,0.057173,0.034693
+154,37071621,val,no_relation,no_change,Actinomyces,"{""taxon"": ""Actinomyces"", ""direction"": ""no_change""}",0.017913,0.461886,0.367137,0.153063
+155,37071621,val,increased,increased,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""increased""}",0.777867,0.049491,0.091698,0.080943
+156,37071621,val,no_relation,no_change,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""no_change""}",0.019189,0.264718,0.505387,0.210706
+157,37071621,val,no_relation,no_relation,Actinomyces,"{""taxon"": ""Actinomyces"", ""direction"": ""no_relation""}",0.037736,0.102782,0.324387,0.535095
+783,40259351,val,no_relation,increased,Bacteroidota,"{""taxon"": ""Bacteroidota"", ""direction"": ""increased""}",0.879412,0.016073,0.070979,0.033536
+784,40259351,val,no_relation,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.822009,0.01705,0.12509,0.035851
+1678,40020117,val,increased,increased,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""increased""}",0.903317,0.039542,0.028543,0.028597
+1679,40020117,val,decreased,decreased,Eubacterium callanderi,"{""taxon"": ""Eubacterium callanderi"", ""direction"": ""decreased""}",0.032062,0.826425,0.066316,0.075197
+87,43091783,val,increased,increased,Lactobacillaceae,"{""taxon"": ""Lactobacillaceae"", ""direction"": ""increased""}",0.927909,0.013204,0.039991,0.018896
+88,43091783,val,increased,increased,Ligilactobacillus salivarius,"{""taxon"": ""Ligilactobacillus salivarius"", ""direction"": ""increased""}",0.839616,0.015345,0.121171,0.023868
+89,43091783,val,increased,increased,Lactobacillus gasseri,"{""taxon"": ""Lactobacillus gasseri"", ""direction"": ""increased""}",0.867465,0.015849,0.099406,0.017281
+90,43091783,val,increased,increased,Limosilactobacillus mucosae,"{""taxon"": ""Limosilactobacillus mucosae"", ""direction"": ""increased""}",0.879548,0.016071,0.087204,0.017177
+450,37344611,val,no_relation,no_change,Fusobacterium,"{""taxon"": ""Fusobacterium"", ""direction"": ""no_change""}",0.232486,0.140798,0.313353,0.313363
+451,37344611,val,no_relation,no_change,Escherichia,"{""taxon"": ""Escherichia"", ""direction"": ""no_change""}",0.258445,0.20029,0.304257,0.237008
+452,37344611,val,no_relation,no_relation,Shigella,"{""taxon"": ""Shigella"", ""direction"": ""no_relation""}",0.039402,0.176258,0.343359,0.440981
+453,37344611,val,no_relation,decreased,Streptococcus,"{""taxon"": ""Streptococcus"", ""direction"": ""decreased""}",0.037209,0.453172,0.331929,0.17769
+454,37344611,val,increased,increased,Pseudomonas,"{""taxon"": ""Pseudomonas"", ""direction"": ""increased""}",0.601053,0.15173,0.1313,0.115917
+455,37344611,val,increased,increased,Malasseziales,"{""taxon"": ""Malasseziales"", ""direction"": ""increased""}",0.624862,0.04498,0.134449,0.195708
+456,37344611,val,increased,increased,Malasseziales,"{""taxon"": ""Malasseziales"", ""direction"": ""increased""}",0.624351,0.044973,0.165293,0.165383
+457,37344611,val,no_relation,no_change,Basidiomycota,"{""taxon"": ""Basidiomycota"", ""direction"": ""no_change""}",0.213045,0.212316,0.390243,0.184395
+458,37344611,val,no_relation,no_change,Ascomycota,"{""taxon"": ""Ascomycota"", ""direction"": ""no_change""}",0.163778,0.269517,0.369101,0.197604
+1526,42033239,val,no_relation,no_relation,Christensenellaceae bacterium,"{""taxon"": ""Christensenellaceae bacterium"", ""direction"": ""no_relation""}",0.034666,0.082081,0.216176,0.667077
+1706,42715096,val,decreased,decreased,Blautia,"{""taxon"": ""Blautia"", ""direction"": ""decreased""}",0.000545,0.991978,0.005808,0.001669
+1707,42715096,val,no_relation,increased,B. wexlerae,"{""taxon"": ""B. wexlerae"", ""direction"": ""increased""}",0.753079,0.032822,0.087119,0.12698
+1708,42715096,val,no_relation,decreased,Blautia,"{""taxon"": ""Blautia"", ""direction"": ""decreased""}",0.127313,0.569997,0.213464,0.089227
+1709,42715096,val,decreased,decreased,B. wexlerae,"{""taxon"": ""B. wexlerae"", ""direction"": ""decreased""}",0.050633,0.89908,0.041105,0.009182
+1710,42715096,val,no_relation,no_relation,B. wexlerae,"{""taxon"": ""B. wexlerae"", ""direction"": ""no_relation""}",0.041897,0.015249,0.302279,0.640575
+520,39032279,val,no_relation,no_relation,Artemisia argyi,"{""taxon"": ""Artemisia argyi"", ""direction"": ""no_relation""}",0.01085,0.021565,0.10297,0.864616
+1306,30587114,val,no_relation,no_relation,E. coli,"{""taxon"": ""E. coli"", ""direction"": ""no_relation""}",0.116266,0.033149,0.272807,0.577778
+714,33525983,val,decreased,decreased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""decreased""}",0.004458,0.962862,0.02878,0.0039
+715,33525983,val,increased,decreased,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""decreased""}",0.079203,0.851382,0.047127,0.022288
+716,33525983,val,increased,increased,Firmicutes phylum,"{""taxon"": ""Firmicutes phylum"", ""direction"": ""increased""}",0.892276,0.014382,0.068233,0.025109
+905,39886918,val,no_relation,no_relation,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""no_relation""}",0.100008,0.068154,0.364026,0.467811
+906,39886918,val,no_relation,no_relation,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""no_relation""}",0.076094,0.20622,0.314131,0.403554
+1452,38000581,val,no_relation,no_relation,L. polysaccharide,"{""taxon"": ""L. polysaccharide"", ""direction"": ""no_relation""}",0.006579,0.029052,0.194559,0.76981
+1353,37098829,val,no_relation,no_relation,A. muciniphila,"{""taxon"": ""A. muciniphila"", ""direction"": ""no_relation""}",0.173739,0.056075,0.140338,0.629848
+1853,32691669,val,increased,increased,Enterobacteriaceae,"{""taxon"": ""Enterobacteriaceae"", ""direction"": ""increased""}",0.756005,0.029204,0.133685,0.081106
+1854,32691669,val,increased,increased,Ruminococcaceae,"{""taxon"": ""Ruminococcaceae"", ""direction"": ""increased""}",0.667679,0.020105,0.14633,0.165886
+1855,32691669,val,increased,increased,Bacteroidaceae,"{""taxon"": ""Bacteroidaceae"", ""direction"": ""increased""}",0.77868,0.02656,0.091285,0.103475
+1856,32691669,val,no_relation,no_change,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""no_change""}",0.260159,0.122627,0.365784,0.25143
+1857,32691669,val,no_relation,no_change,Ruminococcus gnavus,"{""taxon"": ""Ruminococcus gnavus"", ""direction"": ""no_change""}",0.230603,0.06592,0.329746,0.373731
+1858,32691669,val,no_relation,no_change,Klebsiella pneumoniae,"{""taxon"": ""Klebsiella pneumoniae"", ""direction"": ""no_change""}",0.105824,0.119805,0.481968,0.292404
+1859,32691669,val,no_relation,no_relation,Erysipelatoclostridium ramosum,"{""taxon"": ""Erysipelatoclostridium ramosum"", ""direction"": ""no_relation""}",0.243478,0.101368,0.286791,0.368362
+1860,32691669,val,no_relation,no_change,Bacteroides dorei,"{""taxon"": ""Bacteroides dorei"", ""direction"": ""no_change""}",0.244812,0.244341,0.255392,0.255456
+1861,32691669,val,no_relation,no_change,B. fragilis,"{""taxon"": ""B. fragilis"", ""direction"": ""no_change""}",0.295785,0.1582,0.290019,0.255995
+1862,32691669,val,no_relation,no_change,B. uniformis,"{""taxon"": ""B. uniformis"", ""direction"": ""no_change""}",0.301455,0.142315,0.295451,0.26078
+1863,32691669,val,no_relation,no_change,Parabacteroides distasonis,"{""taxon"": ""Parabacteroides distasonis"", ""direction"": ""no_change""}",0.240623,0.113603,0.32286,0.322914
+1864,32691669,val,no_relation,no_change,Streptococcus pasteurianus,"{""taxon"": ""Streptococcus pasteurianus"", ""direction"": ""no_change""}",0.232894,0.141189,0.370923,0.254993
+1865,32691669,val,no_relation,increased,E. coli,"{""taxon"": ""E. coli"", ""direction"": ""increased""}",0.633178,0.031308,0.178179,0.157335
+398,38213219,val,decreased,decreased,F. prausnitzii,"{""taxon"": ""F. prausnitzii"", ""direction"": ""decreased""}",0.017058,0.821868,0.128562,0.032512
+399,38213219,val,decreased,decreased,F. prausnitzii,"{""taxon"": ""F. prausnitzii"", ""direction"": ""decreased""}",0.020313,0.86359,0.090241,0.025857
+400,38213219,val,decreased,decreased,A. muciniphila,"{""taxon"": ""A. muciniphila"", ""direction"": ""decreased""}",0.043158,0.764662,0.149376,0.042805
+401,38213219,val,decreased,decreased,A. muciniphila,"{""taxon"": ""A. muciniphila"", ""direction"": ""decreased""}",0.059174,0.816513,0.090877,0.033437
+402,38213219,val,no_relation,no_relation,F. prausnitzii,"{""taxon"": ""F. prausnitzii"", ""direction"": ""no_relation""}",0.038863,0.082257,0.411898,0.466982
+403,38213219,val,no_relation,no_relation,F. prausnitzii,"{""taxon"": ""F. prausnitzii"", ""direction"": ""no_relation""}",0.42968,0.0213,0.22346,0.325559
+404,38213219,val,decreased,decreased,F. prausnitzii,"{""taxon"": ""F. prausnitzii"", ""direction"": ""decreased""}",0.208667,0.731762,0.015998,0.043573
+405,38213219,val,decreased,decreased,F. prausnitzii,"{""taxon"": ""F. prausnitzii"", ""direction"": ""decreased""}",0.032824,0.959928,0.005292,0.001956
+1531,31520001,val,increased,decreased,Proteobacteria phylum,"{""taxon"": ""Proteobacteria phylum"", ""direction"": ""decreased""}",0.003518,0.976354,0.01798,0.002148
+1532,31520001,val,decreased,decreased,Deltaproteobacteria,"{""taxon"": ""Deltaproteobacteria"", ""direction"": ""decreased""}",0.001472,0.980652,0.017412,0.000464
+1533,31520001,val,decreased,decreased,Oscollospira,"{""taxon"": ""Oscollospira"", ""direction"": ""decreased""}",0.012744,0.893874,0.070488,0.022894
+1534,31520001,val,decreased,decreased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""decreased""}",0.031403,0.810496,0.111555,0.046546
+247,39225490,val,no_relation,no_relation,Prevotellaceae,"{""taxon"": ""Prevotellaceae"", ""direction"": ""no_relation""}",0.179657,0.108071,0.158433,0.553838
+1831,41719918,val,no_relation,no_relation,Arthrospira platensis,"{""taxon"": ""Arthrospira platensis"", ""direction"": ""no_relation""}",0.083734,0.02692,0.179361,0.709985
+601,31740421,val,no_relation,increased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""increased""}",0.712397,0.057995,0.136065,0.093543
+602,31740421,val,increased,decreased,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""decreased""}",0.161892,0.498127,0.21162,0.128362
+287,29632427,val,increased,increased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""increased""}",0.962738,0.019752,0.013216,0.004294
+288,29632427,val,no_relation,increased,Escherichia,"{""taxon"": ""Escherichia"", ""direction"": ""increased""}",0.718338,0.122567,0.147005,0.01209
+289,29632427,val,increased,decreased,Escherichia,"{""taxon"": ""Escherichia"", ""direction"": ""decreased""}",0.334927,0.332249,0.301069,0.031755
+290,29632427,val,increased,decreased,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""decreased""}",0.003942,0.980346,0.013619,0.002093
+291,29632427,val,no_change,no_change,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""no_change""}",0.079031,0.061295,0.818568,0.041106
+292,29632427,val,decreased,decreased,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""decreased""}",0.025204,0.845741,0.087597,0.041458
+756,41763137,val,no_relation,increased,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""increased""}",0.508021,0.047113,0.250039,0.194828
+924,38733401,val,no_relation,increased,Lactobacillus paracasei,"{""taxon"": ""Lactobacillus paracasei"", ""direction"": ""increased""}",0.638926,0.097324,0.1152,0.14855
+1765,36507607,test,no_relation,no_relation,Lactobacillus rhamnosus,"{""taxon"": ""Lactobacillus rhamnosus"", ""direction"": ""no_relation""}",0.343218,0.021871,0.297539,0.337372
+1326,35684007,test,no_relation,increased,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""increased""}",0.966439,0.019871,0.005167,0.008523
+1327,35684007,test,no_relation,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.893815,0.02374,0.048853,0.033592
+1328,35684007,test,no_relation,increased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""increased""}",0.856078,0.029189,0.057345,0.057389
+1329,35684007,test,no_relation,increased,Alistipes,"{""taxon"": ""Alistipes"", ""direction"": ""increased""}",0.822453,0.036021,0.070743,0.070782
+1330,35684007,test,no_relation,decreased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""decreased""}",0.002264,0.913294,0.07194,0.012503
+1331,35684007,test,no_relation,decreased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""decreased""}",0.049744,0.777919,0.137551,0.034785
+1332,35684007,test,no_relation,decreased,Helicobacter,"{""taxon"": ""Helicobacter"", ""direction"": ""decreased""}",0.006637,0.676574,0.239138,0.077651
+1211,36235856,test,no_relation,increased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""increased""}",0.761291,0.022932,0.107868,0.107909
+1212,36235856,test,no_relation,increased,Alistipes,"{""taxon"": ""Alistipes"", ""direction"": ""increased""}",0.686329,0.030117,0.159385,0.124169
+1213,36235856,test,no_relation,no_change,Butyricicoccus,"{""taxon"": ""Butyricicoccus"", ""direction"": ""no_change""}",0.258664,0.044884,0.391457,0.304995
+1214,36235856,test,no_relation,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.570414,0.041255,0.241675,0.146656
+1157,31923541,test,no_relation,no_relation,B. gymnorrhiza,"{""taxon"": ""B. gymnorrhiza"", ""direction"": ""no_relation""}",0.029074,0.017281,0.126697,0.826948
+811,33578232,test,no_relation,increased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""increased""}",0.97278,0.009497,0.013776,0.003948
+812,33578232,test,no_relation,increased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""increased""}",0.91095,0.031152,0.050995,0.006903
+813,33578232,test,no_relation,increased,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""increased""}",0.923895,0.040511,0.03135,0.004244
+814,33578232,test,no_relation,increased,Tenericutes,"{""taxon"": ""Tenericutes"", ""direction"": ""increased""}",0.82218,0.05251,0.114641,0.010669
+865,38664929,test,no_relation,no_relation,Artemisia,"{""taxon"": ""Artemisia"", ""direction"": ""no_relation""}",0.034222,0.092859,0.304307,0.568613
+866,38664929,test,no_relation,decreased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""decreased""}",0.090801,0.860895,0.038549,0.009755
+867,38664929,test,no_relation,increased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""increased""}",0.514866,0.242964,0.213283,0.028887
+1423,33578241,test,no_relation,increased,Selenium,"{""taxon"": ""Selenium"", ""direction"": ""increased""}",0.572612,0.036469,0.20753,0.183388
+1424,33578241,test,no_relation,no_relation,Selenium,"{""taxon"": ""Selenium"", ""direction"": ""no_relation""}",0.07055,0.079462,0.228553,0.621436
+1399,39861331,test,no_relation,increased,Muribaculaceae,"{""taxon"": ""Muribaculaceae"", ""direction"": ""increased""}",0.969034,0.008343,0.008539,0.014083
+1400,39861331,test,no_relation,increased,Rikenella,"{""taxon"": ""Rikenella"", ""direction"": ""increased""}",0.948164,0.010484,0.019381,0.02197
+1401,39861331,test,no_relation,increased,Prevotellaceae,"{""taxon"": ""Prevotellaceae"", ""direction"": ""increased""}",0.884284,0.081628,0.027861,0.006227
+1402,39861331,test,no_relation,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.003901,0.954366,0.033309,0.008424
+962,37047694,test,no_relation,no_relation,S. cerevisiae,"{""taxon"": ""S. cerevisiae"", ""direction"": ""no_relation""}",0.308992,0.047111,0.224337,0.41956
+180,37507685,test,increased,increased,Veillonella,"{""taxon"": ""Veillonella"", ""direction"": ""increased""}",0.616607,0.057073,0.14285,0.18347
+181,37507685,test,increased,no_relation,Lachnoclostridium,"{""taxon"": ""Lachnoclostridium"", ""direction"": ""no_relation""}",0.301921,0.141648,0.243518,0.312913
+182,37507685,test,no_relation,no_change,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""no_change""}",0.376609,0.201024,0.250239,0.172129
+183,37507685,test,no_relation,decreased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""decreased""}",0.015621,0.585586,0.248206,0.150588
+184,37507685,test,no_relation,no_change,Harryflintia,"{""taxon"": ""Harryflintia"", ""direction"": ""no_change""}",0.228667,0.228039,0.32188,0.221414
+185,37507685,test,no_relation,decreased,Harryflintia,"{""taxon"": ""Harryflintia"", ""direction"": ""decreased""}",0.022934,0.521304,0.270067,0.185695
+186,37507685,test,no_relation,no_change,Maegamonas,"{""taxon"": ""Maegamonas"", ""direction"": ""no_change""}",0.235032,0.206994,0.347204,0.210771
+187,37507685,test,no_relation,decreased,Maegamonas,"{""taxon"": ""Maegamonas"", ""direction"": ""decreased""}",0.017946,0.523944,0.298362,0.159748
+188,37507685,test,no_relation,no_change,Phascolarctobacterium,"{""taxon"": ""Phascolarctobacterium"", ""direction"": ""no_change""}",0.207576,0.234583,0.330504,0.227337
+189,37507685,test,no_relation,decreased,Phascolarctobacterium,"{""taxon"": ""Phascolarctobacterium"", ""direction"": ""decreased""}",0.02144,0.552302,0.289467,0.136792
+1746,37548631,test,no_relation,no_relation,Lactobacillus acidophilus,"{""taxon"": ""Lactobacillus acidophilus"", ""direction"": ""no_relation""}",0.21133,0.060406,0.274756,0.453508
+1747,37548631,test,no_relation,no_relation,L. acidophilus,"{""taxon"": ""L. acidophilus"", ""direction"": ""no_relation""}",0.0847,0.12289,0.233056,0.559354
+1748,37548631,test,no_relation,decreased,L. acidophilus,"{""taxon"": ""L. acidophilus"", ""direction"": ""decreased""}",0.095471,0.704406,0.151035,0.049087
+1749,37548631,test,no_relation,increased,L. acidophilus,"{""taxon"": ""L. acidophilus"", ""direction"": ""increased""}",0.686415,0.063587,0.169768,0.08023
+1750,37548631,test,no_relation,increased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""increased""}",0.911262,0.014661,0.039344,0.034733
+1751,37548631,test,no_relation,increased,Romboutsia,"{""taxon"": ""Romboutsia"", ""direction"": ""increased""}",0.739712,0.022223,0.141059,0.097006
+1752,37548631,test,no_relation,increased,L. acidophilus,"{""taxon"": ""L. acidophilus"", ""direction"": ""increased""}",0.726762,0.067298,0.109333,0.096606
+1753,37548631,test,no_relation,increased,L. acidophilus,"{""taxon"": ""L. acidophilus"", ""direction"": ""increased""}",0.520478,0.079396,0.187431,0.212695
+858,29143816,test,increased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.106455,0.474602,0.272763,0.146181
+1945,22241076,test,no_relation,no_relation,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""no_relation""}",0.021056,0.195692,0.158047,0.625205
+1061,36088655,test,no_relation,increased,F. nucleatum,"{""taxon"": ""F. nucleatum"", ""direction"": ""increased""}",0.913076,0.021348,0.02869,0.036885
+1000,40613917,test,no_relation,increased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""increased""}",0.594629,0.048706,0.13465,0.222015
+1001,40613917,test,no_relation,no_relation,Agathobacter,"{""taxon"": ""Agathobacter"", ""direction"": ""no_relation""}",0.255857,0.136889,0.28466,0.322594
+1002,40613917,test,no_relation,no_change,Anaerostipes,"{""taxon"": ""Anaerostipes"", ""direction"": ""no_change""}",0.270469,0.087751,0.300842,0.340938
+1003,40613917,test,no_relation,no_relation,Enterorhabdus,"{""taxon"": ""Enterorhabdus"", ""direction"": ""no_relation""}",0.209389,0.067907,0.294358,0.428346
+1004,40613917,test,no_relation,no_relation,Colinsella,"{""taxon"": ""Colinsella"", ""direction"": ""no_relation""}",0.37173,0.093949,0.201705,0.332617
+1005,40613917,test,no_relation,no_relation,Ruminococcus,"{""taxon"": ""Ruminococcus"", ""direction"": ""no_relation""}",0.171087,0.071258,0.286016,0.471639
+1006,40613917,test,no_relation,no_relation,Subdoligranulum,"{""taxon"": ""Subdoligranulum"", ""direction"": ""no_relation""}",0.328404,0.064634,0.194701,0.412261
+1007,40613917,test,no_relation,no_relation,Lachnoclostridium,"{""taxon"": ""Lachnoclostridium"", ""direction"": ""no_relation""}",0.185821,0.08774,0.213707,0.512732
+1008,40613917,test,no_relation,no_relation,Coriobacteriales,"{""taxon"": ""Coriobacteriales"", ""direction"": ""no_relation""}",0.16959,0.080071,0.261581,0.488758
+1009,40613917,test,no_relation,no_relation,Erysipelotrichaceae,"{""taxon"": ""Erysipelotrichaceae"", ""direction"": ""no_relation""}",0.18387,0.098331,0.19303,0.524769
+1634,40195063,test,no_relation,no_relation,Bifidobacterium infantis,"{""taxon"": ""Bifidobacterium infantis"", ""direction"": ""no_relation""}",0.040667,0.045965,0.268652,0.644716
+1635,40195063,test,no_relation,no_relation,B. infantis,"{""taxon"": ""B. infantis"", ""direction"": ""no_relation""}",0.040381,0.051713,0.316447,0.591459
+1636,40195063,test,no_relation,increased,B. infantis,"{""taxon"": ""B. infantis"", ""direction"": ""increased""}",0.599798,0.081087,0.248033,0.071082
+1529,39535140,test,no_relation,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.027757,0.81293,0.12715,0.032163
+1530,39535140,test,increased,increased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""increased""}",0.822339,0.067114,0.027066,0.083481
+739,33926254,test,increased,increased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""increased""}",0.996827,0.002797,0.000245,0.000131
+740,33926254,test,decreased,decreased,Helicobacter,"{""taxon"": ""Helicobacter"", ""direction"": ""decreased""}",0.001691,0.992461,0.005496,0.000352
+1680,26423113,test,no_relation,no_relation,R. gnavus,"{""taxon"": ""R. gnavus"", ""direction"": ""no_relation""}",0.146781,0.113619,0.257691,0.48191
+1681,26423113,test,no_relation,no_relation,B. vulgatus,"{""taxon"": ""B. vulgatus"", ""direction"": ""no_relation""}",0.113977,0.310477,0.217181,0.358365
+1682,26423113,test,no_relation,no_relation,C. perfringens,"{""taxon"": ""C. perfringens"", ""direction"": ""no_relation""}",0.168949,0.168434,0.212465,0.450151
+1683,26423113,test,no_relation,decreased,Blautia,"{""taxon"": ""Blautia"", ""direction"": ""decreased""}",0.002637,0.731598,0.108204,0.157561
+1684,26423113,test,no_relation,decreased,Roseburia,"{""taxon"": ""Roseburia"", ""direction"": ""decreased""}",0.003017,0.652118,0.161627,0.183237
+433,27999802,test,no_relation,increased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""increased""}",0.513561,0.085213,0.117979,0.283247
+434,27999802,test,no_relation,no_change,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""no_change""}",0.064587,0.049773,0.470134,0.415506
+435,27999802,test,no_relation,no_relation,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""no_relation""}",0.034993,0.138789,0.4126,0.413618
+436,27999802,test,decreased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.009196,0.958143,0.029538,0.003123
+437,27999802,test,decreased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.008078,0.829318,0.140961,0.021643
+438,27999802,test,no_relation,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.002311,0.956075,0.033984,0.00763
+439,27999802,test,no_relation,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.005089,0.863393,0.102184,0.029333
+440,27999802,test,no_relation,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.020345,0.875168,0.091976,0.012511
+441,27999802,test,no_relation,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.025572,0.662796,0.248682,0.06295
+442,27999802,test,increased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.013,0.93482,0.036768,0.015411
+1673,37379640,test,no_relation,no_relation,Lactobacillus casei,"{""taxon"": ""Lactobacillus casei"", ""direction"": ""no_relation""}",0.193766,0.048841,0.263981,0.493412
+1674,37379640,test,no_relation,no_relation,L. casei,"{""taxon"": ""L. casei"", ""direction"": ""no_relation""}",0.211387,0.060357,0.296589,0.431667
+1675,37379640,test,no_relation,decreased,L. casei,"{""taxon"": ""L. casei"", ""direction"": ""decreased""}",0.142276,0.56045,0.201786,0.095488
+1676,37379640,test,no_relation,increased,L. casei,"{""taxon"": ""L. casei"", ""direction"": ""increased""}",0.50822,0.145464,0.244403,0.101913
+1677,37379640,test,no_relation,increased,L. casei,"{""taxon"": ""L. casei"", ""direction"": ""increased""}",0.598512,0.043186,0.167884,0.190418
+1421,42173912,test,decreased,decreased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""decreased""}",0.002746,0.977128,0.016064,0.004062
+1422,42173912,test,increased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.255769,0.694304,0.033905,0.016022
+1387,36271551,test,no_relation,no_relation,A. carmichaelii,"{""taxon"": ""A. carmichaelii"", ""direction"": ""no_relation""}",0.056347,0.071203,0.103774,0.768676
+1927,39027140,test,no_relation,no_change,Akkermansia muciniphila,"{""taxon"": ""Akkermansia muciniphila"", ""direction"": ""no_change""}",0.217186,0.03319,0.421331,0.328293
+1928,39027140,test,no_relation,no_change,Parabacteroides distasonis,"{""taxon"": ""Parabacteroides distasonis"", ""direction"": ""no_change""}",0.251951,0.072118,0.379879,0.296053
+1714,38667792,test,no_relation,decreased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""decreased""}",0.147602,0.454039,0.32566,0.072698
+1715,38667792,test,no_relation,no_change,Blautia,"{""taxon"": ""Blautia"", ""direction"": ""no_change""}",0.255488,0.327406,0.271614,0.145492
+1349,41474524,test,decreased,decreased,Anaerostipes hadrus,"{""taxon"": ""Anaerostipes hadrus"", ""direction"": ""decreased""}",0.009253,0.944107,0.037225,0.009415
+1350,41474524,test,decreased,decreased,Roseburia intestinalis,"{""taxon"": ""Roseburia intestinalis"", ""direction"": ""decreased""}",0.010669,0.960605,0.024471,0.004255
+1351,41474524,test,decreased,decreased,Coprococcus catus,"{""taxon"": ""Coprococcus catus"", ""direction"": ""decreased""}",0.01081,0.973606,0.013275,0.002308
+1352,41474524,test,increased,increased,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""increased""}",0.855829,0.054644,0.065441,0.024086
+873,29462388,test,decreased,decreased,Ruminococcaceae,"{""taxon"": ""Ruminococcaceae"", ""direction"": ""decreased""}",0.018819,0.907187,0.052218,0.021777
+874,29462388,test,decreased,decreased,Rikenellaceae,"{""taxon"": ""Rikenellaceae"", ""direction"": ""decreased""}",0.014719,0.91105,0.056035,0.018196
+875,29462388,test,decreased,decreased,Christensenellaceae,"{""taxon"": ""Christensenellaceae"", ""direction"": ""decreased""}",0.054757,0.755885,0.13364,0.055717
+876,29462388,test,increased,increased,Enterobacteriaceae,"{""taxon"": ""Enterobacteriaceae"", ""direction"": ""increased""}",0.731054,0.209392,0.047533,0.012021
+1479,42173578,test,no_relation,no_relation,F. rodentium,"{""taxon"": ""F. rodentium"", ""direction"": ""no_relation""}",0.275738,0.069229,0.176102,0.478931
+1480,42173578,test,no_relation,increased,F. rodentium,"{""taxon"": ""F. rodentium"", ""direction"": ""increased""}",0.600988,0.038329,0.146843,0.21384
+1481,42173578,test,no_relation,no_relation,F. rodentium,"{""taxon"": ""F. rodentium"", ""direction"": ""no_relation""}",0.482444,0.039498,0.180391,0.297667
+1202,36669152,test,no_relation,increased,L. plantarum,"{""taxon"": ""L. plantarum"", ""direction"": ""increased""}",0.564088,0.097498,0.148058,0.190356
+1203,36669152,test,no_relation,increased,L. plantarum,"{""taxon"": ""L. plantarum"", ""direction"": ""increased""}",0.60675,0.072204,0.150457,0.170589
+141,38404132,test,no_relation,no_relation,Enterococcus mundtii,"{""taxon"": ""Enterococcus mundtii"", ""direction"": ""no_relation""}",0.1227,0.333088,0.109597,0.434616
+1270,17455205,test,increased,no_change,Ruminococcus,"{""taxon"": ""Ruminococcus"", ""direction"": ""no_change""}",0.095165,0.292744,0.38095,0.23114
+1271,17455205,test,increased,no_change,Eubacterium,"{""taxon"": ""Eubacterium"", ""direction"": ""no_change""}",0.008566,0.467808,0.35561,0.168016
+1272,17455205,test,increased,decreased,Fusobacterium,"{""taxon"": ""Fusobacterium"", ""direction"": ""decreased""}",0.00556,0.50061,0.321629,0.172202
+1273,17455205,test,increased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.007518,0.676553,0.230943,0.084986
+1274,17455205,test,increased,decreased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""decreased""}",0.001701,0.535039,0.301724,0.161536
+1582,36321893,test,no_relation,no_relation,Lactobacillus plantarum,"{""taxon"": ""Lactobacillus plantarum"", ""direction"": ""no_relation""}",0.093624,0.030127,0.116423,0.759827
+1903,30791234,test,decreased,decreased,Lachnospiraceae,"{""taxon"": ""Lachnospiraceae"", ""direction"": ""decreased""}",0.001692,0.996408,0.001433,0.000466
+1904,30791234,test,decreased,decreased,Lachnospiraceae,"{""taxon"": ""Lachnospiraceae"", ""direction"": ""decreased""}",0.004036,0.989384,0.00525,0.00133
+1905,30791234,test,decreased,decreased,Lachnospiraceae,"{""taxon"": ""Lachnospiraceae"", ""direction"": ""decreased""}",0.003461,0.970908,0.020452,0.005179
+1906,30791234,test,no_relation,no_relation,Clostridium butyricum,"{""taxon"": ""Clostridium butyricum"", ""direction"": ""no_relation""}",0.237774,0.124783,0.18719,0.450253
+1359,31059977,test,no_relation,no_relation,Hericium erinaceus,"{""taxon"": ""Hericium erinaceus"", ""direction"": ""no_relation""}",0.126656,0.059536,0.120387,0.693421
+1521,33258388,test,increased,no_relation,E. coli,"{""taxon"": ""E. coli"", ""direction"": ""no_relation""}",0.422063,0.10547,0.192354,0.280113
+591,40571931,test,no_relation,no_relation,Faecalibacterium,"{""taxon"": ""Faecalibacterium"", ""direction"": ""no_relation""}",0.071149,0.170514,0.264346,0.49399
+592,40571931,test,no_relation,no_relation,Faecalibacterium,"{""taxon"": ""Faecalibacterium"", ""direction"": ""no_relation""}",0.102214,0.148651,0.351167,0.397969
+593,40571931,test,no_relation,no_relation,Veillonella,"{""taxon"": ""Veillonella"", ""direction"": ""no_relation""}",0.085645,0.205245,0.267692,0.441418
+594,40571931,test,no_relation,no_relation,Veillonella,"{""taxon"": ""Veillonella"", ""direction"": ""no_relation""}",0.087646,0.185416,0.296085,0.430853
+595,40571931,test,no_relation,no_change,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""no_change""}",0.018957,0.43098,0.292196,0.257867
+596,40571931,test,no_relation,no_change,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""no_change""}",0.026747,0.368865,0.339771,0.264616
+597,40571931,test,no_relation,no_relation,Blautia,"{""taxon"": ""Blautia"", ""direction"": ""no_relation""}",0.081587,0.152379,0.289193,0.476842
+598,40571931,test,no_relation,no_relation,Blautia,"{""taxon"": ""Blautia"", ""direction"": ""no_relation""}",0.072677,0.153785,0.338659,0.434879
+599,40571931,test,no_relation,no_relation,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""no_relation""}",0.020971,0.289148,0.280986,0.408895
+600,40571931,test,no_relation,no_relation,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""no_relation""}",0.015965,0.220247,0.334387,0.429401
+1323,42075123,test,no_relation,no_relation,Bacillus licheniformis,"{""taxon"": ""Bacillus licheniformis"", ""direction"": ""no_relation""}",0.101333,0.061113,0.186376,0.651178
+1324,42075123,test,no_relation,no_relation,Bacillus licheniformis,"{""taxon"": ""Bacillus licheniformis"", ""direction"": ""no_relation""}",0.276009,0.069133,0.176033,0.478825
+1269,41923590,test,no_relation,no_relation,Salvia,"{""taxon"": ""Salvia"", ""direction"": ""no_relation""}",0.022316,0.040989,0.170809,0.765886
+1711,38913606,test,no_relation,decreased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""decreased""}",0.025945,0.758089,0.172375,0.043592
+1712,38913606,test,no_relation,decreased,Actinobacteriota,"{""taxon"": ""Actinobacteriota"", ""direction"": ""decreased""}",0.056724,0.690524,0.201737,0.051015
+1713,38913606,test,no_relation,decreased,Bacteroidota,"{""taxon"": ""Bacteroidota"", ""direction"": ""decreased""}",0.042077,0.745668,0.144151,0.068104
+760,37447380,test,no_relation,no_relation,N. commune,"{""taxon"": ""N. commune"", ""direction"": ""no_relation""}",0.461492,0.020223,0.226894,0.291391
+1637,32466328,test,increased,no_change,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""no_change""}",0.333635,0.121805,0.272234,0.272326
+1735,34685776,test,no_relation,decreased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""decreased""}",0.059846,0.50054,0.310194,0.129419
+1736,34685776,test,no_relation,decreased,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""decreased""}",0.017896,0.523113,0.335501,0.12349
+1737,34685776,test,no_relation,no_relation,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""no_relation""}",0.236264,0.12593,0.25974,0.378065
+1738,34685776,test,no_relation,no_relation,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""no_relation""}",0.04437,0.17489,0.294711,0.486029
+1015,38363772,test,no_relation,decreased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""decreased""}",0.041706,0.652558,0.143249,0.162488
+1016,38363772,test,no_relation,no_relation,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""no_relation""}",0.029188,0.457362,0.193776,0.319674
+142,33548121,test,increased,increased,Bifidobacterium,"{""taxon"": ""Bifidobacterium"", ""direction"": ""increased""}",0.963839,0.01069,0.018619,0.006852
+143,33548121,test,increased,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.924415,0.016892,0.049033,0.009659
+144,33548121,test,increased,increased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""increased""}",0.865745,0.100951,0.021665,0.011639
+145,33548121,test,no_relation,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.953925,0.028781,0.009718,0.007575
+146,33548121,test,no_relation,increased,Bifidobacterium,"{""taxon"": ""Bifidobacterium"", ""direction"": ""increased""}",0.793527,0.030715,0.124043,0.051715
+147,33548121,test,no_relation,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.768922,0.038245,0.140961,0.051871
+1132,21984234,test,increased,increased,Bifidobacterium,"{""taxon"": ""Bifidobacterium"", ""direction"": ""increased""}",0.806873,0.035381,0.122611,0.035135
+1133,21984234,test,increased,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.672845,0.048657,0.216467,0.062031
+829,32485282,test,no_relation,increased,L. acidophilus,"{""taxon"": ""L. acidophilus"", ""direction"": ""increased""}",0.838508,0.017388,0.063062,0.081042
+883,40077650,test,no_relation,increased,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""increased""}",0.989002,0.005166,0.004115,0.001717
+884,40077650,test,no_relation,decreased,Akkermansia,"{""taxon"": ""Akkermansia"", ""direction"": ""decreased""}",0.001906,0.987211,0.009586,0.001298
+1787,22507188,test,no_relation,no_change,L. lactis,"{""taxon"": ""L. lactis"", ""direction"": ""no_change""}",0.078249,0.3503,0.37217,0.199281
+1946,41131583,test,decreased,decreased,Ruminococcus,"{""taxon"": ""Ruminococcus"", ""direction"": ""decreased""}",0.004558,0.991907,0.002887,0.000648
+1947,41131583,test,decreased,decreased,R. torques,"{""taxon"": ""R. torques"", ""direction"": ""decreased""}",0.006639,0.990936,0.002022,0.000403
+1948,41131583,test,no_relation,no_relation,R. torques,"{""taxon"": ""R. torques"", ""direction"": ""no_relation""}",0.14443,0.0318,0.335342,0.488428
+956,33045169,test,no_relation,no_relation,Peptostretococcus anaerobius,"{""taxon"": ""Peptostretococcus anaerobius"", ""direction"": ""no_relation""}",0.314079,0.02906,0.193177,0.463684
+957,33045169,test,no_relation,no_relation,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""no_relation""}",0.157147,0.05096,0.276053,0.515839
+958,33045169,test,no_relation,no_relation,Shigella,"{""taxon"": ""Shigella"", ""direction"": ""no_relation""}",0.045724,0.045671,0.291457,0.617149
+959,33045169,test,no_relation,no_relation,Escherichia,"{""taxon"": ""Escherichia"", ""direction"": ""no_relation""}",0.246446,0.090567,0.290216,0.37277
+830,34899735,test,no_relation,no_relation,S. cerevisiae,"{""taxon"": ""S. cerevisiae"", ""direction"": ""no_relation""}",0.130733,0.214723,0.160318,0.494225
+1760,25844959,test,increased,increased,Bacteroidetes,"{""taxon"": ""Bacteroidetes"", ""direction"": ""increased""}",0.982952,0.007472,0.006503,0.003073
+1761,25844959,test,decreased,decreased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""decreased""}",0.000407,0.946342,0.050724,0.002526
+1762,25844959,test,increased,increased,Enterobacteriaceae,"{""taxon"": ""Enterobacteriaceae"", ""direction"": ""increased""}",0.944104,0.019558,0.029003,0.007334
+1763,25844959,test,increased,increased,Eschericia coli,"{""taxon"": ""Eschericia coli"", ""direction"": ""increased""}",0.968621,0.013783,0.013675,0.003921
+1764,25844959,test,decreased,decreased,Faecalibacterium prausnitzii,"{""taxon"": ""Faecalibacterium prausnitzii"", ""direction"": ""decreased""}",0.000616,0.988478,0.008473,0.002433
+1868,26922889,test,no_relation,no_relation,Titanium,"{""taxon"": ""Titanium"", ""direction"": ""no_relation""}",0.00358,0.018121,0.197416,0.780883
+1869,26922889,test,increased,increased,Gammaproteobacteria,"{""taxon"": ""Gammaproteobacteria"", ""direction"": ""increased""}",0.626788,0.039804,0.235262,0.098146
+1870,26922889,test,no_relation,no_change,Fusobacteria,"{""taxon"": ""Fusobacteria"", ""direction"": ""no_change""}",0.364263,0.171097,0.30257,0.162069
+767,37774039,test,no_relation,no_relation,Sodium,"{""taxon"": ""Sodium"", ""direction"": ""no_relation""}",0.000904,0.019996,0.161048,0.818051
+768,37774039,test,increased,increased,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""increased""}",0.782917,0.135405,0.040826,0.040852
+769,37774039,test,increased,increased,Shigella flexneri,"{""taxon"": ""Shigella flexneri"", ""direction"": ""increased""}",0.538984,0.32615,0.075804,0.059063
+770,37774039,test,decreased,increased,Bifidobacterium pseudolongum,"{""taxon"": ""Bifidobacterium pseudolongum"", ""direction"": ""increased""}",0.772657,0.171995,0.04302,0.012328
+1084,22623042,test,decreased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.001653,0.975567,0.019749,0.003031
+1085,22623042,test,decreased,decreased,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""decreased""}",0.007333,0.96009,0.025998,0.006579
+1086,22623042,test,increased,increased,Enterococcus,"{""taxon"": ""Enterococcus"", ""direction"": ""increased""}",0.754773,0.130807,0.093539,0.020881
+1087,22623042,test,decreased,decreased,Bacteroides,"{""taxon"": ""Bacteroides"", ""direction"": ""decreased""}",0.012416,0.768891,0.154328,0.064366
+1088,22623042,test,decreased,decreased,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""decreased""}",0.00356,0.678402,0.215969,0.102069
+1248,42860401,test,increased,no_relation,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""no_relation""}",0.029579,0.217273,0.221388,0.53176
+1413,34664587,test,no_relation,no_relation,L. barbarum,"{""taxon"": ""L. barbarum"", ""direction"": ""no_relation""}",0.073964,0.03451,0.285922,0.605604
+1925,40629893,test,no_relation,increased,Firmicutes,"{""taxon"": ""Firmicutes"", ""direction"": ""increased""}",0.939604,0.019375,0.028945,0.012075
+1918,35087228,test,increased,increased,Bacteroides vulgatus,"{""taxon"": ""Bacteroides vulgatus"", ""direction"": ""increased""}",0.860638,0.037648,0.047657,0.054057
+1919,35087228,test,no_relation,no_change,B. vulgatus,"{""taxon"": ""B. vulgatus"", ""direction"": ""no_change""}",0.036492,0.031749,0.465762,0.465998
+1920,35087228,test,no_relation,no_relation,B. vulgatus,"{""taxon"": ""B. vulgatus"", ""direction"": ""no_relation""}",0.32203,0.150581,0.183666,0.343723
+249,38905376,test,no_relation,no_relation,Consortium,"{""taxon"": ""Consortium"", ""direction"": ""no_relation""}",0.006624,0.020284,0.177484,0.795608
+250,38905376,test,no_relation,no_relation,Consortium,"{""taxon"": ""Consortium"", ""direction"": ""no_relation""}",0.008442,0.025857,0.15885,0.806851
+251,38905376,test,no_relation,no_relation,Consortium,"{""taxon"": ""Consortium"", ""direction"": ""no_relation""}",0.00663,0.01796,0.177912,0.797498
+252,38905376,test,no_relation,increased,Defluviitaleaceae,"{""taxon"": ""Defluviitaleaceae"", ""direction"": ""increased""}",0.616649,0.094527,0.058249,0.230576
+253,38905376,test,no_relation,increased,Odoribacter,"{""taxon"": ""Odoribacter"", ""direction"": ""increased""}",0.668522,0.054802,0.050448,0.226228
+254,38905376,test,no_relation,no_relation,Defluviitaleaceae,"{""taxon"": ""Defluviitaleaceae"", ""direction"": ""no_relation""}",0.113799,0.145968,0.18131,0.558923
+255,38905376,test,no_relation,no_relation,Defluviitaleaceae,"{""taxon"": ""Defluviitaleaceae"", ""direction"": ""no_relation""}",0.028509,0.144609,0.184107,0.642775
+256,38905376,test,no_relation,no_relation,Odoribacter,"{""taxon"": ""Odoribacter"", ""direction"": ""no_relation""}",0.382468,0.066404,0.176777,0.374351
+257,38905376,test,no_relation,no_relation,Odoribacter,"{""taxon"": ""Odoribacter"", ""direction"": ""no_relation""}",0.178913,0.202611,0.15156,0.466917
+116,38374283,test,increased,decreased,Faecalibacterium,"{""taxon"": ""Faecalibacterium"", ""direction"": ""decreased""}",0.042103,0.745874,0.173329,0.038694
+117,38374283,test,increased,no_change,Ruminococcus,"{""taxon"": ""Ruminococcus"", ""direction"": ""no_change""}",0.056113,0.414483,0.411491,0.117913
+118,38374283,test,increased,no_change,Coprococcus,"{""taxon"": ""Coprococcus"", ""direction"": ""no_change""}",0.118767,0.414446,0.362821,0.103966
+119,38374283,test,increased,decreased,Dorea,"{""taxon"": ""Dorea"", ""direction"": ""decreased""}",0.047217,0.507578,0.33608,0.109125
+120,38374283,test,increased,decreased,Parabacteroides,"{""taxon"": ""Parabacteroides"", ""direction"": ""decreased""}",0.067277,0.497037,0.34775,0.087936
+121,38374283,test,increased,no_change,Eubacterium,"{""taxon"": ""Eubacterium"", ""direction"": ""no_change""}",0.044237,0.419622,0.427923,0.108218
+122,38374283,test,increased,no_change,Oscillibacter,"{""taxon"": ""Oscillibacter"", ""direction"": ""no_change""}",0.070944,0.408096,0.415809,0.105152
+123,38374283,test,increased,decreased,Prevotella,"{""taxon"": ""Prevotella"", ""direction"": ""decreased""}",0.083556,0.54472,0.252454,0.11927
+124,38374283,test,decreased,no_change,Proteobacteria,"{""taxon"": ""Proteobacteria"", ""direction"": ""no_change""}",0.044246,0.419675,0.427883,0.108196
+125,38374283,test,decreased,no_change,Actinobacteria,"{""taxon"": ""Actinobacteria"", ""direction"": ""no_change""}",0.079615,0.404084,0.401309,0.114992
+1722,25580435,test,increased,no_relation,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""no_relation""}",0.270104,0.162717,0.181856,0.385323
+658,33177380,test,no_relation,no_relation,Clostridium difficile,"{""taxon"": ""Clostridium difficile"", ""direction"": ""no_relation""}",0.017596,0.144469,0.071246,0.766689
+1255,41303686,test,no_relation,no_relation,Allium sativum,"{""taxon"": ""Allium sativum"", ""direction"": ""no_relation""}",0.101905,0.054022,0.13876,0.705313
+1624,42933623,test,no_relation,no_relation,Salvia,"{""taxon"": ""Salvia"", ""direction"": ""no_relation""}",0.005822,0.025678,0.176667,0.791832
+1733,32182248,test,no_relation,no_relation,Clostridium difficile,"{""taxon"": ""Clostridium difficile"", ""direction"": ""no_relation""}",0.009153,0.178864,0.096715,0.715269
+1734,32182248,test,no_relation,no_relation,Clostridium difficile,"{""taxon"": ""Clostridium difficile"", ""direction"": ""no_relation""}",0.008872,0.093224,0.0957,0.802204
+1642,26447965,test,no_relation,no_change,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""no_change""}",0.322565,0.081093,0.298092,0.298251
+778,35234309,test,no_relation,no_relation,Diabetes mellitus,"{""taxon"": ""Diabetes mellitus"", ""direction"": ""no_relation""}",0.175916,0.136776,0.239517,0.447791
+1847,42544276,test,no_relation,no_relation,Magnolia biondii,"{""taxon"": ""Magnolia biondii"", ""direction"": ""no_relation""}",0.036242,0.040626,0.168353,0.754779
+1507,39742094,test,no_relation,no_relation,Houttuynia cordata,"{""taxon"": ""Houttuynia cordata"", ""direction"": ""no_relation""}",0.003534,0.0242,0.051894,0.920373
+1813,32356528,test,no_relation,no_change,Lactobacillus,"{""taxon"": ""Lactobacillus"", ""direction"": ""no_change""}",0.401486,0.147117,0.267499,0.183898
+1814,32356528,test,no_relation,no_change,Bifidobacterium,"{""taxon"": ""Bifidobacterium"", ""direction"": ""no_change""}",0.275446,0.214264,0.332346,0.177944
+1815,32356528,test,no_relation,decreased,Clostridium,"{""taxon"": ""Clostridium"", ""direction"": ""decreased""}",0.080208,0.461697,0.257464,0.200631
+943,20848492,test,decreased,decreased,Eubacterium,"{""taxon"": ""Eubacterium"", ""direction"": ""decreased""}",0.262578,0.628771,0.094203,0.014448
+944,20848492,test,decreased,decreased,Bacteroides fragilis,"{""taxon"": ""Bacteroides fragilis"", ""direction"": ""decreased""}",0.108114,0.797148,0.084626,0.010111
+945,20848492,test,decreased,decreased,B. vulgatus,"{""taxon"": ""B. vulgatus"", ""direction"": ""decreased""}",0.268839,0.644566,0.078336,0.008258
+946,20848492,test,decreased,decreased,Ruminococcus albus,"{""taxon"": ""Ruminococcus albus"", ""direction"": ""decreased""}",0.279005,0.590223,0.109255,0.021517
+947,20848492,test,decreased,decreased,R. callidus,"{""taxon"": ""R. callidus"", ""direction"": ""decreased""}",0.365176,0.531037,0.08485,0.018936
+948,20848492,test,decreased,decreased,R. bromii,"{""taxon"": ""R. bromii"", ""direction"": ""decreased""}",0.34866,0.507032,0.122941,0.021367
+949,20848492,test,decreased,increased,Faecalibacterium prausnitzii,"{""taxon"": ""Faecalibacterium prausnitzii"", ""direction"": ""increased""}",0.592942,0.317092,0.071808,0.018158
+950,20848492,test,increased,decreased,Enterococcus,"{""taxon"": ""Enterococcus"", ""direction"": ""decreased""}",0.140672,0.629928,0.187548,0.041852
+951,20848492,test,increased,decreased,Clostridium difficile,"{""taxon"": ""Clostridium difficile"", ""direction"": ""decreased""}",0.048856,0.673558,0.180797,0.096789
+952,20848492,test,increased,decreased,Escherichia coli,"{""taxon"": ""Escherichia coli"", ""direction"": ""decreased""}",0.196514,0.685339,0.094302,0.023846
+953,20848492,test,increased,decreased,Shigella flexneri,"{""taxon"": ""Shigella flexneri"", ""direction"": ""decreased""}",0.101073,0.658589,0.196488,0.04385
+954,20848492,test,increased,decreased,Listeria,"{""taxon"": ""Listeria"", ""direction"": ""decreased""}",0.036334,0.729369,0.187008,0.047289
+955,20848492,test,increased,increased,Enterococcus,"{""taxon"": ""Enterococcus"", ""direction"": ""increased""}",0.960912,0.013656,0.021248,0.004184

@@ -1,0 +1,5 @@
+model,temperature,ece_before,ece_after,nll_before,nll_after,top_prob_label_equals_answer
+BiomedBERT,2.376,0.051,0.196,0.686,0.75,1.0
+Qwen zero-shot,4.93,0.418,0.094,2.529,1.4,0.9
+Qwen few-shot,1.76,0.222,0.121,1.545,1.315,0.909
+Qwen LoRA,1.576,0.1,0.045,0.688,0.589,0.991

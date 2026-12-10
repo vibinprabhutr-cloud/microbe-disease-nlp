@@ -1,0 +1,7 @@
+model,test_macro_f1,ci_low,ci_high,accuracy
+majority class,0.267,0.232,0.298,0.67
+keyword rule,0.604,0.481,0.709,0.67
+BiomedBERT,0.694,0.576,0.825,0.774
+Qwen zero-shot,0.379,0.274,0.482,0.357
+Qwen few-shot,0.488,0.372,0.6,0.526
+Qwen LoRA,0.715,0.579,0.829,0.783

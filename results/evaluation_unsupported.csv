@@ -1,0 +1,28 @@
+model,kind,rows,out_of,rate
+majority class,invented direction,0,154,0.0
+majority class,wrong direction,0,76,0.0
+majority class,invalid output,0,230,0.0
+majority class,any unsupported answer,0,230,0.0
+keyword rule,invented direction,50,154,0.325
+keyword rule,wrong direction,15,76,0.197
+keyword rule,invalid output,0,230,0.0
+keyword rule,any unsupported answer,65,230,0.283
+BiomedBERT,invented direction,25,154,0.162
+BiomedBERT,wrong direction,18,76,0.237
+BiomedBERT,invalid output,0,230,0.0
+BiomedBERT,any unsupported answer,43,230,0.187
+Qwen zero-shot,invented direction,119,154,0.773
+Qwen zero-shot,wrong direction,26,76,0.342
+Qwen zero-shot,invalid output,2,230,0.009
+Qwen zero-shot,taxon not in sentence,1,230,0.004
+Qwen zero-shot,any unsupported answer,147,230,0.639
+Qwen few-shot,invented direction,70,154,0.455
+Qwen few-shot,wrong direction,30,76,0.395
+Qwen few-shot,invalid output,0,230,0.0
+Qwen few-shot,taxon not in sentence,1,230,0.004
+Qwen few-shot,any unsupported answer,101,230,0.439
+Qwen LoRA,invented direction,31,154,0.201
+Qwen LoRA,wrong direction,17,76,0.224
+Qwen LoRA,invalid output,0,230,0.0
+Qwen LoRA,taxon not in sentence,1,230,0.004
+Qwen LoRA,any unsupported answer,49,230,0.213

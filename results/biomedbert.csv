@@ -1,0 +1,2 @@
+model,runs,seeds,chosen_seed,chosen_best_epoch,chosen_val_macro_f1,chosen_test_macro_f1,test_mean,test_sd,test_min,test_max
+BiomedBERT,5,42 43 44 45 46,43,9,0.5264,0.6938,0.6216,0.0736,0.524,0.6938

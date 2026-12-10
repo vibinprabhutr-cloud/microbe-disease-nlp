@@ -1,0 +1,16 @@
+fit 464 rows, validation 92 rows (28 papers), test 230 rows
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+You're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+epoch 1: validation macro-F1 0.176
+epoch 2: validation macro-F1 0.431
+epoch 3: validation macro-F1 0.297
+epoch 4: validation macro-F1 0.446
+epoch 5: validation macro-F1 0.470
+epoch 6: validation macro-F1 0.479
+epoch 7: validation macro-F1 0.491
+epoch 8: validation macro-F1 0.516
+epoch 9: validation macro-F1 0.526
+epoch 10: validation macro-F1 0.526
+seed 43: best epoch 9; validation macro-F1 0.526; test macro-F1 0.694
