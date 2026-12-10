@@ -6,9 +6,9 @@
 Runs on your main Python (needs scipy). Reads every model output that exists:
   results/biomedbert_all_predictions.csv   (.venv/Scripts/python scripts/train_biomedbert.py all)
   results/llm_lora_all_predictions.csv     (python scripts/llm_classify.py lora_all, on Kaggle)
-and your own labels for the rows you labelled, as a reference. Writes
+and the hand labels, as a reference. Writes
   results/literature_cd_genera.csv          per source and genus: papers saying up / down, the overall direction, a sign test
-  results/literature_vs_markers.csv         the 8 marker genera: Gevers et al. 2014, your 16S data, and each source
+  results/literature_vs_markers.csv         the 8 marker genera: Gevers et al. 2014, the Crohn's 16S data, and each source
   results/literature_vs_coefficients.csv    genera with a non-zero elastic-net coefficient, by tissue, against each source
 """
 import csv, json, re, sys
@@ -104,7 +104,7 @@ def cd_rows(results):
     with open(DATA / "abstracts.jsonl", encoding="utf-8") as f:
         papers = {p["pmid"]: f"{p.get('title', '')} {p.get('abstract', '')}" for p in map(json.loads, f)}
     corpus = spelled_out(papers.values())
-    sources = {"your labels": {r["row_id"]: r["label"] for r in read_csv(DATA / "labels.csv") if r["label"] != "skip"}}
+    sources = {"hand labels": {r["row_id"]: r["label"] for r in read_csv(DATA / "labels.csv") if r["label"] != "skip"}}
     for name, f in SOURCES.items():
         if (results / f).exists():
             preds = {r["row_id"]: r["pred"] for r in read_csv(results / f)}
@@ -136,7 +136,7 @@ def cmd_run(results=ROOT / "results"):
         sig = [f"{g} {v['direction']} (q {v['bh_q']})" for g, v in t.items() if v["bh_q"] != "" and v["bh_q"] < 0.05]
         print(f"{s}: q < 0.05 after correcting for the {sum(v['bh_q'] != '' for v in t.values())} genera tested: {', '.join(sig) or 'none'}")
     sources = list(tables)
-    print("\nThe 8 marker genera (reported: Gevers et al. 2014; observed: your 16S data, rectum / ileum):")
+    print("\nThe 8 marker genera (reported: Gevers et al. 2014; observed: the Crohn's 16S data, rectum / ileum):")
     genera = list(dict.fromkeys(m["genus"][3:] for m in markers))
     rep = {m["genus"][3:]: m["reported_in_CD"] for m in markers}
     obs = {(m["site"], m["genus"][3:]): m["observed"] for m in markers}
@@ -151,7 +151,7 @@ def cmd_run(results=ROOT / "results"):
         a, n = agreement((d[g], rep[g]) for g in genera)
         o, m = agreement((d[g], obs[(site, g)]) for g in genera for site in ("rectum", "ileum"))
         print(f"  {s}: agrees with the reported direction for {a} of the {n} marker genera it gives a direction for "
-              f"(of 8); with your 16S data in {o} of {m} genus-tissue checks (of 16)")
+              f"(of 8); with the Crohn's 16S data in {o} of {m} genus-tissue checks (of 16)")
 
     print("\nGenera with a non-zero elastic-net coefficient (positive = more in CD):")
     out = []

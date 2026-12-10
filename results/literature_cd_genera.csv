@@ -1,29 +1,29 @@
 source,genus,rows,papers,papers_up,papers_down,papers_mixed,papers_no_change,direction,sign_test_p,bh_q
-your labels,Akkermansia,4,4,0,2,0,0,down,0.5,1.0
-your labels,Anaerostipes,1,1,0,1,0,0,down,1.0,1.0
-your labels,Bacteroides,13,8,2,3,0,0,down,1.0,1.0
-your labels,Bifidobacterium,2,2,1,0,0,0,up,1.0,1.0
-your labels,Blautia,2,2,0,0,0,0,none,,
-your labels,Clostridium,7,6,1,2,0,0,down,1.0,1.0
-your labels,Coprococcus,2,2,0,1,0,0,down,1.0,1.0
-your labels,Desulfovibrio,1,1,0,0,0,0,none,,
-your labels,Erysipelatoclostridium,2,2,0,0,0,0,none,,
-your labels,Escherichia,18,15,10,0,0,0,up,0.00195,0.0293
-your labels,Eubacterium,2,2,0,2,0,0,down,0.5,1.0
-your labels,Faecalibacterium,19,10,1,6,0,0,down,0.125,0.938
-your labels,Fusobacterium,1,1,0,0,0,0,none,,
-your labels,Lachnoclostridium,1,1,1,0,0,0,up,1.0,1.0
-your labels,Lactobacillus,2,2,1,0,0,0,up,1.0,1.0
-your labels,Odoribacter,2,1,0,0,0,0,none,,
-your labels,Oscillibacter,1,1,0,0,0,0,none,,
-your labels,Parabacteroides,1,1,0,0,0,0,none,,
-your labels,Phascolarctobacterium,1,1,0,0,0,0,none,,
-your labels,Prevotella,5,3,1,0,0,0,up,1.0,1.0
-your labels,Roseburia,2,2,0,1,0,0,down,1.0,1.0
-your labels,Ruminococcus,8,6,1,3,0,0,down,0.625,1.0
-your labels,Streptococcus,1,1,0,0,0,0,none,,
-your labels,Sutterella,1,1,0,0,0,0,none,,
-your labels,Veillonella,2,2,1,0,0,0,up,1.0,1.0
+hand labels,Akkermansia,4,4,0,2,0,0,down,0.5,1.0
+hand labels,Anaerostipes,1,1,0,1,0,0,down,1.0,1.0
+hand labels,Bacteroides,13,8,2,3,0,0,down,1.0,1.0
+hand labels,Bifidobacterium,2,2,1,0,0,0,up,1.0,1.0
+hand labels,Blautia,2,2,0,0,0,0,none,,
+hand labels,Clostridium,7,6,1,2,0,0,down,1.0,1.0
+hand labels,Coprococcus,2,2,0,1,0,0,down,1.0,1.0
+hand labels,Desulfovibrio,1,1,0,0,0,0,none,,
+hand labels,Erysipelatoclostridium,2,2,0,0,0,0,none,,
+hand labels,Escherichia,18,15,10,0,0,0,up,0.00195,0.0293
+hand labels,Eubacterium,2,2,0,2,0,0,down,0.5,1.0
+hand labels,Faecalibacterium,19,10,1,6,0,0,down,0.125,0.938
+hand labels,Fusobacterium,1,1,0,0,0,0,none,,
+hand labels,Lachnoclostridium,1,1,1,0,0,0,up,1.0,1.0
+hand labels,Lactobacillus,2,2,1,0,0,0,up,1.0,1.0
+hand labels,Odoribacter,2,1,0,0,0,0,none,,
+hand labels,Oscillibacter,1,1,0,0,0,0,none,,
+hand labels,Parabacteroides,1,1,0,0,0,0,none,,
+hand labels,Phascolarctobacterium,1,1,0,0,0,0,none,,
+hand labels,Prevotella,5,3,1,0,0,0,up,1.0,1.0
+hand labels,Roseburia,2,2,0,1,0,0,down,1.0,1.0
+hand labels,Ruminococcus,8,6,1,3,0,0,down,0.625,1.0
+hand labels,Streptococcus,1,1,0,0,0,0,none,,
+hand labels,Sutterella,1,1,0,0,0,0,none,,
+hand labels,Veillonella,2,2,1,0,0,0,up,1.0,1.0
 BiomedBERT,Akkermansia,10,10,2,4,0,0,down,0.688,1.0
 BiomedBERT,Alistipes,2,2,0,0,0,0,none,,
 BiomedBERT,Anaerostipes,4,4,1,2,0,0,down,1.0,1.0

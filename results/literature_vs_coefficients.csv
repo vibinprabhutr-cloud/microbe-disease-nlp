@@ -1,4 +1,4 @@
-site,genus,coefficient,your labels,BiomedBERT,Qwen LoRA
+site,genus,coefficient,hand labels,BiomedBERT,Qwen LoRA
 rectum,Bifidobacterium,-0.1214,"up (1 up, 0 down)","up (5 up, 3 down)","up (6 up, 4 down)"
 rectum,Odoribacter,0.2036,"none (0 up, 0 down)","down (0 up, 1 down)","tie (1 up, 1 down)"
 rectum,Lactobacillus,-0.2315,"up (1 up, 0 down)","up (2 up, 0 down)","tie (2 up, 2 down)"

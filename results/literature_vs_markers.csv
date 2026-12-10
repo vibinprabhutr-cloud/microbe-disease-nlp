@@ -1,4 +1,4 @@
-genus,reported_in_CD,observed_rectum,observed_ileum,your labels,BiomedBERT,Qwen LoRA
+genus,reported_in_CD,observed_rectum,observed_ileum,hand labels,BiomedBERT,Qwen LoRA
 Escherichia,up,up,up,"up (10 up, 0 down)","up (27 up, 3 down)","up (26 up, 4 down)"
 Haemophilus,up,up,up,not mentioned,"up (2 up, 0 down)","up (2 up, 0 down)"
 Veillonella,up,up,up,"up (1 up, 0 down)","up (3 up, 1 down)","up (4 up, 0 down)"
